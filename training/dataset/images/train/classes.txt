@@ -1,0 +1,10 @@
+apple
+avocado
+banana
+lemon
+mandarin
+mango
+pear
+persimmon
+pomegranate
+strawberry
